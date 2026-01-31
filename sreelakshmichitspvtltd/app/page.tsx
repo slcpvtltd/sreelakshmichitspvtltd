@@ -1,9 +1,15 @@
-import Image from "next/image";
+import Navbar from "@/components/Navbar";
+import Hero from "@/components/Hero";
+import Vision from "@/components/vision";
 
 export default function Home() {
   return (
-     <div>
-    <h1>Welcome to Sreelakshmi Chits Pvt Ltd</h1>
-     </div>
+    <>
+      <Navbar />
+      <main className="pt-16">
+        <Hero />
+        <Vision />
+      </main>
+    </>
   );
 }
