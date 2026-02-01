@@ -9,7 +9,39 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: 'Hanken Grotesk', Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 html{
   scroll-behavior: smooth;
+}
+
+
+/* 1. The Scrollbar Track (the background) */
+::-webkit-scrollbar {
+  width: 10px; 
+  height: 10px; 
+}
+
+/* 2. The Background of the scrollbar */
+::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+}
+
+/* 3. The Scrollbar Handle (the part that moves) */
+::-webkit-scrollbar-thumb {
+  background: #0051A1; 
+  border-radius: 10px; 
+  border: 2px solid #f1f1f1; 
+}
+
+/* 4. Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #003d7a; /* A slightly darker blue when hovering */
+}
+
+/* For Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #0051A1 #f1f1f1;
 }
