@@ -83,7 +83,9 @@ export default function PhotoShowcase() {
                     alt="Sreelakshmi Chits Gallery"
                     className="object-cover w-full h-full"
                     crop="fill"
-                    gravity="center"
+                    gravity="auto" 
+                    quality="auto" // Automatically compresses for speed
+                    format="auto"
                   />
                 </div>
               ))}
