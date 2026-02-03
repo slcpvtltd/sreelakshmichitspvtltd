@@ -25,7 +25,17 @@ export default function MalayalamBanner() {
       </div>
 
       {/* --- DESKTOP VIEW (Kept Exactly the Same) --- */}
-      <div className="hidden md:block relative w-full h-175">
+      {/* <div className="hidden md:block relative w-full h-175">
+        <Image
+          src="/trustfactor.png" 
+          alt="വിശ്വസ്തം സുരക്ഷിതം സുനിശ്ചിതം"
+          fill
+          className="object-cover"
+          priority
+        />
+      </div> */}
+
+      <div className="hidden md:block relative w-full aspect-16/7 lg:aspect-21/9">
         <Image
           src="/trustfactor.png" 
           alt="വിശ്വസ്തം സുരക്ഷിതം സുനിശ്ചിതം"

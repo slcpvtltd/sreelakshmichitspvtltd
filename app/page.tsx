@@ -8,6 +8,7 @@ import WhyChits from "@/components/whychits";
 import OurPromise from "@/components/ourpromise";
 import OurTeam from "@/components/ourteam";
 import JoinUs from "@/components/joinus";
+import PhotoShowcase from "@/components/PhotoShowcase";
 
 export default function Home() {
   return (
@@ -21,6 +22,7 @@ export default function Home() {
         <WhyChits />
         <OurPromise />
         <OurTeam />
+        <PhotoShowcase />
         <JoinUs />
         <Footer />
       </main>

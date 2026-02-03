@@ -1,4 +1,4 @@
-import { Phone } from 'lucide-react';
+import { Phone, ArrowRight } from 'lucide-react';
 
 export default function JoinUs() {
   return (
@@ -7,40 +7,44 @@ export default function JoinUs() {
         
         {/* Main Heading */}
         <h2 className="text-4xl md:text-6xl font-light mb-8 text-[#505050]">
-          <span className="text-[#0051A1]">Join Us</span> Today
+          <span className="text-[#0051A1] font-bold">Join Us</span> Today
         </h2>
 
         {/* Description */}
-        <p className="text-[#505050] text-lg md:text-2xl leading-relaxed mb-10  mx-auto">
+        <p className="text-[#505050] text-lg md:text-2xl leading-relaxed mb-12 mx-auto max-w-2xl">
           Whether you&apos;re saving for your family&apos;s future, looking for a reliable way to 
           grow your income, or simply want a partner you can trust — Sreelakshmi Chits 
           is here for you.
         </p>
 
-        {/* Main CTA Button */}
-        <div className="flex justify-center mb-12">
+        {/* Highlighted CTA Area */}
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+          {/* Primary Action: Call */}
           <a 
             href="tel:+917994384335" 
-            className="flex items-center gap-3 bg-[#0051A1] text-white px-8 py-4 rounded-full font-semibold hover:bg-[#003d7a] transition-all shadow-lg hover:shadow-xl"
+            className="w-full sm:w-auto flex items-center justify-center gap-3 bg-[#0051A1] text-white px-8 py-4 rounded-full font-semibold hover:bg-[#003d7a] transition-all shadow-lg hover:shadow-xl active:scale-95"
           >
             <Phone size={20} />
             Call Us: +91 7994384335
           </a>
-        </div>
 
-        {/* Secondary Links */}
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-6 md:gap-12">
+          
           <a 
-            href="#" 
-            className="text-[#0051A1] font-medium border-b border-transparent hover:border-[#0051A1] transition-all"
-          >
-            Visit Our Branches Across Kerala
-          </a>
-          <a 
-            href="#" 
-            className="text-[#0051A1] font-medium border-b border-transparent hover:border-[#0051A1] transition-all"
+            href="#schemes" 
+            className="w-full sm:w-auto flex items-center justify-center gap-3 bg-white text-[#0051A1] border-2 border-[#0051A1] px-8 py-4 rounded-full font-semibold hover:bg-[#0051A1] hover:text-white transition-all shadow-md active:scale-95 group"
           >
             Explore Our Chit Schemes
+            <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
+          </a>
+        </div>
+
+        {/* Sub-link */}
+        <div className="flex justify-center">
+          <a 
+            href="#" 
+            className="text-[#505050] text-sm font-medium border-b border-gray-400 hover:text-[#0051A1] hover:border-[#0051A1] transition-all"
+          >
+            Visit Our Branches Across Kerala
           </a>
         </div>
         
