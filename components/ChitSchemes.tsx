@@ -21,7 +21,7 @@ export default function ChitSchemes({ isVisible }: { isVisible: boolean }) {
         
         {/* Direct Download Button for Mobile */}
         <a 
-          href="/CHITTY SCHEME.pdf" 
+          href="/chitty-scheme.pdf" 
           download="Sreelakshmi_Chitty_Schemes.pdf"
           className="flex items-center justify-between bg-white border-2 border-[#0051A1] text-[#0051A1] p-4 rounded-2xl shadow-md active:scale-95 transition-all"
         >
@@ -64,14 +64,14 @@ export default function ChitSchemes({ isVisible }: { isVisible: boolean }) {
       <div className="hidden md:block">
         <div className="relative w-full aspect-video max-h-[700px] border-2 border-gray-200 rounded-3xl overflow-hidden shadow-2xl">
           <iframe 
-            src="/CHITTY SCHEME.pdf#toolbar=1" 
+            src="/chitty-scheme.pdf#toolbar=1" 
             className="w-full h-full border-none"
             title="Sreelakshmi Chitty Scheme"
           />
         </div>
         <div className="mt-4 flex justify-end">
           <a 
-            href="/CHITTY SCHEME.pdf" 
+            href="/chitty-scheme.pdf" 
             download 
             className="flex items-center gap-2 text-[#0051A1] font-bold hover:underline"
           >
