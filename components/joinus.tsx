@@ -1,6 +1,12 @@
-import { Phone, ArrowRight } from 'lucide-react';
+"use client"; // Required for useState
+
+import { useState } from 'react';
+import { Phone, ArrowRight, FileText, X } from 'lucide-react';
+import ChitSchemes from './ChitSchemes';
 
 export default function JoinUs() {
+  const [showSchemes, setShowSchemes] = useState(false);
+
   return (
     <section id="contact" className="py-20 bg-[#EDF9FF] scroll-mt-10">
       <div className="container mx-auto px-6 max-w-4xl text-center">
@@ -17,29 +23,40 @@ export default function JoinUs() {
           is here for you.
         </p>
 
-        {/* Highlighted CTA Area */}
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+        {/* Action Buttons */}
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8">
           {/* Primary Action: Call */}
           <a 
             href="tel:+917994384335" 
-            className="w-full sm:w-auto flex items-center justify-center gap-3 bg-[#0051A1] text-white px-8 py-4 rounded-full font-semibold hover:bg-[#003d7a] transition-all shadow-lg hover:shadow-xl active:scale-95"
+            className="w-full sm:w-auto flex items-center justify-center gap-3 bg-[#0051A1] text-white px-8 py-4 rounded-full font-semibold hover:bg-[#003d7a] transition-all shadow-lg active:scale-95"
           >
             <Phone size={20} />
             Call Us: +91 7994384335
           </a>
 
-          
-          <a 
-            href="#schemes" 
+          {/* Toggle Button for PDF Scheme */}
+          <button 
+            onClick={() => setShowSchemes(!showSchemes)}
             className="w-full sm:w-auto flex items-center justify-center gap-3 bg-white text-[#0051A1] border-2 border-[#0051A1] px-8 py-4 rounded-full font-semibold hover:bg-[#0051A1] hover:text-white transition-all shadow-md active:scale-95 group"
           >
-            Explore Our Chit Schemes
-            <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
-          </a>
+            {showSchemes ? (
+              <>
+                <X size={20} /> Close Scheme
+              </>
+            ) : (
+              <>
+                <FileText size={20} /> Explore Our Chit Schemes
+                <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
+              </>
+            )}
+          </button>
         </div>
 
-        {/* Sub-link */}
-        <div className="flex justify-center">
+        {/* Embedded PDF Component */}
+        <ChitSchemes isVisible={showSchemes} />
+        
+        {/* Optional: Quick link to branches */}
+        <div className="mt-12 flex justify-center">
           <a 
             href="#" 
             className="text-[#505050] text-sm font-medium border-b border-gray-400 hover:text-[#0051A1] hover:border-[#0051A1] transition-all"
