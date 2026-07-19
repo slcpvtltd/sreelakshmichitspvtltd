@@ -28,9 +28,10 @@ export default function Footer() {
           <div>
             <h3 className="text-xl font-bold mb-6">Quick Links</h3>
             <ul className="space-y-4">
-              <li><Link href="/about" className="hover:underline opacity-90">About Us</Link></li>
-              <li><Link href="/services" className="hover:underline opacity-90">Services</Link></li>
               <li><Link href="/" className="hover:underline opacity-90">Home</Link></li>
+              <li><Link href="#vision" className="hover:underline opacity-90">Our Story</Link></li>
+              <li><Link href="#WhyChits" className="hover:underline opacity-90">Why Chits</Link></li>
+              <li><Link href="#contact" className="hover:underline opacity-90">Contact</Link></li>
             </ul>
           </div>
 

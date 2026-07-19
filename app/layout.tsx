@@ -10,21 +10,26 @@ const hankenGrotesk = Hanken_Grotesk({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.sreelakshmichits.com"),
+
   // Primary SEO
   title: "Sreelakshmi Chits | Trusted Savings & Investments in Kerala",
   description: "വിശ്വസ്തം, സുരക്ഷിതം, സുനിശ്ചിതം. Join Sreelakshmi Chits for reliable savings and community-based financial growth since 1993.",
   keywords: ["Sreelakshmi Chits", "Chit Fund Kerala", "Best Savings Plan Alappuzha", "Trusted Chits Mannar", "Financial Security"],
   authors: [{ name: "Sreelakshmi Chits" }],
-  
+  alternates: {
+    canonical: "https://www.sreelakshmichits.com",
+  },
+
   // Social Media Sharing
   openGraph: {
     title: "Sreelakshmi Chits | വിശ്വസ്തം, സുരക്ഷിതം, സുനിശ്ചിതം",
     description: "Secure your future with Kerala's most trusted chit fund partner.",
-    url: "https://www.sreelakshmichits.com", 
+    url: "https://www.sreelakshmichits.com",
     siteName: "Sreelakshmi Chits",
     images: [
       {
-        url: "/logo.png", 
+        url: "/logo.png",
         width: 1200,
         height: 630,
         alt: "Sreelakshmi Chits - Financial Security",
@@ -32,6 +37,12 @@ export const metadata: Metadata = {
     ],
     locale: "en_IN",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Sreelakshmi Chits | Trusted Savings & Investments in Kerala",
+    description: "Secure your future with Kerala's most trusted chit fund partner.",
+    images: ["/logo.png"],
   },
 };
 
@@ -51,9 +62,9 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "FinancialService",
               "name": "Sreelakshmi Chits And Finance",
-              "image": "https://sreelakshmichits.com/logo.png",
-              "@id": "https://sreelakshmichits.com",
-              "url": "https://sreelakshmichits.com",
+              "image": "https://www.sreelakshmichits.com/logo.png",
+              "@id": "https://www.sreelakshmichits.com",
+              "url": "https://www.sreelakshmichits.com",
               "telephone": "+917994384335",
               "address": {
                 "@type": "PostalAddress",

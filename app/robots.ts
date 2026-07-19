@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://sreelakshmichits.com/sitemap.xml',
+    sitemap: 'https://www.sreelakshmichits.com/sitemap.xml',
   };
 }

@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import { ExternalLink } from 'lucide-react';
 
 export default function OurTeam() {
   const team = [
@@ -37,15 +36,7 @@ export default function OurTeam() {
 
               {/* Name and Role */}
               <h3 className="text-xl font-bold text-gray-900">{member.name}</h3>
-              <p className="text-gray-500 text-sm mb-6">{member.role}</p>
-
-              {/* Bio Link */}
-              <a 
-                href="/bio" 
-                className="flex items-center gap-1 text-[#0051A1] text-sm font-semibold hover:underline"
-              >
-                Bio <ExternalLink size={14} />
-              </a>
+              <p className="text-gray-500 text-sm">{member.role}</p>
             </div>
           ))}
         </div>
