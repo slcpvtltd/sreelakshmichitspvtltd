@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Hanken_Grotesk } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/Navbar";
 
 const hankenGrotesk = Hanken_Grotesk({
   subsets: ["latin"],
@@ -92,7 +91,6 @@ export default function RootLayout({
         />
       </head>
       <body className={`${hankenGrotesk.className} antialiased`}>
-        <Navbar />
         {children}
       </body>
     </html>
